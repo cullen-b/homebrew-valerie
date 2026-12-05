@@ -24,7 +24,5 @@ cask "valerie" do
 
   caveats <<~EOS
     Valerie updates itself; there's no need to `brew upgrade` it.
-    Until Valerie is notarized by Apple, the first time you open it macOS may say it can't check it for malware:
-    click Done, then System Settings > Privacy & Security > Open Anyway (once).
   EOS
 end
